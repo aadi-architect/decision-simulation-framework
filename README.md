@@ -44,7 +44,7 @@ than one utility number.
 
 ## Status
 
-**Specification [Designed].** The simulation model and its consequence spaces are documented (`Emotional × Social × Practical`); the optimization layer and runtime execution are **[Aspirational]**. Reference R-Score implementation is public in `emotional-ai-architecture` (14/14 tests passing); full SIM Core runtime is in progress.
+**Specification [Designed].** The simulation model and its consequence spaces are documented (`Emotional × Social × Practical`); the optimization layer and runtime execution are **[Aspirational]**. The R-Score reference implementation is in a private repository; full SIM Core runtime is in progress.
 
 ## Integration
 
@@ -56,7 +56,6 @@ SIM Core is one of three Project SIM components:
 
 Related specifications:
 
-- [emotional-ai-architecture](https://github.com/aadi-architect/emotional-ai-architecture) — EFL, TEL, SRE
 - [cognitive-pattern-tools](https://github.com/aadi-architect/cognitive-pattern-tools) — SAG, OMP
 
 ## Intended applications
